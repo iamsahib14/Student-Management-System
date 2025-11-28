@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+    
+}
+.header{
+    background-color: skyblue;
+    line-height: 70px;
+    padding-left: 30px;
+}
+a ,a:hover{
+    text-decoration: none;
+}
+
+.logout{
+    float: right;
+    padding-right: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: bold;
+}
+ul li a:hover{
+    color: rgb(238, 255, 4);
+        text-decoration: none;
+}
+
+ul{
+    background-color: #424a5b;
+    width: 16%;
+    height: 100%;
+    position: fixed;
+    padding-top: 5%;
+    text-align: center;
+}
+ul li{
+    list-style: none;
+    padding-bottom: 30px;
+    font-size: 15px;
+   
+    
+}
+
+.content{
+    margin-top: 5%;
+    margin-left: 20%;
+}
